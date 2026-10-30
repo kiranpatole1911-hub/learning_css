@@ -1,0 +1,38 @@
+@media (min-width:320px) and (max-width:767px)
+{
+body{
+background-color: aqua;
+}
+figure{
+    justify-content: center;
+    border-image: 200px  solid red;
+    box-shadow: 25px 5px 5px  gray;
+}
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color: gold;
+}
+}
+@media (min-width:768px){
+body{
+background-color:blue;
+}
+figure{
+    justify-content: center;
+    border-image: 200px  solid green;
+    box-shadow: 25px 5px 5px  gray;
+}
+p{
+    font-family: serif;
+    font-size: 30px;
+    color: palevioletred;
+}
+}
+
+
+
+
+
+    
+}

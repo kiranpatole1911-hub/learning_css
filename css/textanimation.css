@@ -1,0 +1,29 @@
+.text_container{
+    display: flex;
+    justify-content: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 80px;
+    font-weight: 75px;
+    letter-spacing: 5px;
+
+}
+.text_container{
+height: 75px;
+box-shadow: 0px 20px 10px green;
+background-color: aqua;
+background-clip: text;
+color:transparent;
+transform-origin:bottom ;
+animation: getUpDown 10s infinite;
+}
+.text_container>b:nth-child(1){animation-delay: 0s;}
+.text_container>b:nth-child(2){animation-delay: 0.25s;}
+.text_container>b:nth-child(3){animation-delay: 0.50s;}
+.text_container>b:nth-child(4){animation-delay: 0.75s;}
+.text_container>b:nth-child(5){animation-delay: 1s;}
+  
+
+@keyframes getUpDown{
+    from{transform: rotateX('85deg');}
+    
+}
